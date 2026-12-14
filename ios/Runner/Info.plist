@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Prime Estate requires live camera access to record real-time property walkthrough videos.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Prime Estate requires microphone access to record audio during property walkthrough videos.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Prime Estate requires your exact GPS location to verify the property address during live video recording.</string>
+</dict>
+</plist>
